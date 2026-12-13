@@ -24,7 +24,11 @@ The app stores the following locally on your iPhone:
 - Your settings (units, heart-rate zones, preferences)
 - Optional raw sensor logs (CSV), only if you enable them in Settings
 
-This data stays on your device. Deleting the app deletes it.
+This data stays on your device. Deleting the app deletes the app's copy.
+Note: the app's Documents folder is visible in the Files app, so workout
+files (and raw CSV logs, when enabled) can be browsed, copied, or shared
+from there — as can anything you export. Copies made outside the app are
+yours to manage.
 
 ## Sign in with Apple
 
@@ -50,8 +54,8 @@ If you choose to connect your Strava account, the app uploads your completed
 workouts (time, distance, pace, and heart-rate data) directly from your device
 to your own Strava account using Strava's official API. This happens only when
 you enable auto-upload or tap upload. Your Strava credentials are handled by
-Strava's own sign-in page; the app stores only the access token, in the iOS
-Keychain. One technical detail: because Strava's OAuth flow requires a
+Strava's own sign-in page; the app stores its Strava access and refresh
+tokens in the iOS Keychain. One technical detail: because Strava's OAuth flow requires a
 confidential client secret, the sign-in token exchange and token refresh pass
 through a small relay operated by the developer solely to complete that
 exchange with Strava. The relay is not used for your workout data, which is
